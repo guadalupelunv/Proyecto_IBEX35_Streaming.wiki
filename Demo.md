@@ -1,11 +1,11 @@
-# 8.Puesta en marcha
+# 7. Puesta en marcha
 
 Para comprobar el funcionamiento del proyecto necesitaremos seguir los siguientes pasos hasta poder visualizar el proyecto.
 Primero necesitaremos que las máquinas virtuales estén encendidas para empezar a iniciar HDFS, Yarn, Spark y Kafka además de Kafka Connect.
 
 ![Máquinas iniciadas](img/vms.png)
 
-## 1. Inicio de HDFS, Yarn y Spark
+## 7.1. Inicio de HDFS, Yarn y Spark
 
 1. Iniciamos con los siguientes comandos HDFS y Yarn.
 
@@ -60,9 +60,9 @@ bin/connect-distributed.sh /opt/kafka/proyecto_final_GLV/config/worker1.properti
 
 ![Inicio Kafka](img/kafka_ini.png)
 
-## 2. Demo del proyecto
+## 7.2. Demo del proyecto
 
-### 2.1 Creación de topics e inicio de Grafana y Prometheus
+### 7.2.1 Creación de topics e inicio de Grafana y Prometheus
 
 Nuestros sitemas ya están listos, ahora crearemos todo lo necesario para que funcione el proyecto.
 
@@ -105,7 +105,7 @@ Ahora si ponemos en el navegador nuestra ip y el puerto de Prometheus en mi caso
 
 ![Prometheus2](img/prometheus2.png)
 
-## 2.2 Generación de datos
+## 7.2.2 Generación de datos
 
 1. Primero ejecutamos la orden para que spark empiece a consumir y procesar los datos.
 ```
@@ -145,7 +145,7 @@ También podremos borrarlos con lo siguiente si es necesario.
  curl -X DELETE http://192.168.67.10:8083/connectors/postgres-sink-ibex-news
  ```
 
-## 2.3 Comprobación
+## 7.2.3 Comprobación
 
 Con todo lo anterior neustro proyecto de Big Data debería de funcionar y podremos comprobarlo.
 

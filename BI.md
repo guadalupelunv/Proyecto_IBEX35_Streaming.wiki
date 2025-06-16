@@ -1,4 +1,4 @@
-# Conclusión y Business Intelligence
+# 8. Conclusión y Business Intelligence
 
 Tras haber explorado todos los apartados de este proyecto, podemos extraer valiosas conclusiones y aplicar la Business Intelligence para una toma de decisiones más informada.
 
