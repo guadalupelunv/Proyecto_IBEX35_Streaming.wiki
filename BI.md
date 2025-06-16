@@ -1,9 +1,18 @@
-## Objetivo del Proyecto
+# Conclusión y Business Intelligence
 
-El propósito principal es observar cómo afectan los titulares de noticias, positivos, negativos o neutros al comportamiento bursátil de las empresas. Para ello, se simula un flujo continuo de datos bursátiles y noticias económicas que alimentan un pipeline completo de procesamiento en tiempo real.
+Tras haber explorado todos los apartados de este proyecto, podemos extraer valiosas conclusiones y aplicar la Business Intelligence para una toma de decisiones más informada.
 
-## Business Intelligence 
+El propósito principal era observar cómo los titulares de noticias, clasificados por su sentimiento (positivo, negativo o neutro), afectan el comportamiento bursátil de las empresas. Hemos logrado esto al simular un flujo continuo de datos bursátiles y noticias económicas que alimentan un pipeline completo de procesamiento en tiempo real.
 
-A través del procesamiento, almacenamiento y visualización de los datos, el proyecto busca extraer patrones y analizar correlaciones entre los eventos informativos y la evolución bursátil, facilitando así la comprensión del impacto mediático en los mercados financieros y por lo tanto poder tomar mejores desiciones sobre la compra de acciones de estas empresas.
+A través del procesamiento, almacenamiento y visualización de los datos, nuestro proyecto nos permite extraer patrones y analizar correlaciones entre los eventos informativos y la evolución bursátil. Esto facilita la comprensión del impacto mediático en los mercados financieros y, por lo tanto, nos capacita para tomar mejores decisiones sobre la compra o venta de acciones de estas empresas.
 
-Para poder entender todo el proceso que se lleva a cabo en este proyecto, podemos visitar todas las páginas de esta Wiki.
+Como hemos observado en nuestro dashboard, podemos:
+
+- **Identificar tendencias**: Vemos cómo la acumulación de noticias positivas o negativas sobre una empresa a menudo precede o coincide con movimientos significativos en su cotización o por lo menos así tendría que ser ya que a veces no se visualiza así por ser datos sintéticos. Esto sugiere que el sentimiento mediático puede ser un predictor de tendencias bursátiles.
+- **Evaluar el impacto de eventos específicos**: Al correlacionar picos de sentimiento (tanto positivos como negativos) con movimientos bruscos en el precio de las acciones, podemos inferir el efecto inmediato de noticias importantes, lo que es vital para reaccionar a tiempo en un mercado volátil.
+- **Detectar divergencias**: En ciertos casos, el sentimiento de las noticias y la evolución bursátil podrían no alinearse. Analizar estas divergencias puede revelar que el mercado ya ha asimilado la noticia, o que otros factores (macroeconómicos o sectoriales) tienen un peso mayor en ese momento.
+- **Anticipar movimientos futuros**: Aunque las simulaciones simplifican la realidad, el sistema proporciona un marco para hipotetizar sobre la dirección del mercado basándose en el sentimiento prevalente de las noticias. Una tendencia sostenida en el sentimiento general de las noticias para una empresa o para el IBEX en su conjunto podría ser una señal temprana de un cambio en la percepción del mercado.
+- **Monitorizar la salud mediática de las empresas**: La visión consolidada del sentimiento de todas las empresas del IBEX es una herramienta poderosa para entender la percepción pública y el ambiente mediático general. Esto es crucial no solo para inversores que buscan oportunidades o quieren mitigar riesgos, sino también para profesionales de comunicación y relaciones públicas que necesitan gestionar la reputación de una marca.
+
+En resumen, este proyecto logra algo muy importante: demuestra que podemos usar un sistema de Big Data para manejar y mostrar muchísima información en el momento. Lo más valioso es que nos permite transformar datos simples, como las noticias y las cotizaciones de la bolsa, en información útil para tomar decisiones.
+Al entender cómo se relacionan el sentimiento de las noticias (si son buenas o malas) y el comportamiento del mercado (cómo suben o bajan las acciones), los usuarios pueden invertir de forma más inteligente y adelantarse a lo que pueda pasar. Esto significa que pueden reducir riesgos y aprovechar oportunidades que, de otro modo, se perderían entre la enorme cantidad de información que circula cada día.
