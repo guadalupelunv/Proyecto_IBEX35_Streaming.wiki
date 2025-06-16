@@ -10,4 +10,5 @@
 7. [Puesta en marcha](https://github.com/iesgrancapitan-CEIABD-BDA/proyecto-final-bda-2024-25-guadalupelunv/wiki/Demo)
 8. [Conclusión y BI](https://github.com/iesgrancapitan-CEIABD-BDA/proyecto-final-bda-2024-25-guadalupelunv/wiki/BI)
 9. [Futuras mejoras](https://github.com/iesgrancapitan-CEIABD-BDA/proyecto-final-bda-2024-25-guadalupelunv/wiki/Futuras-Mejoras)
+
 [Extra: Creación de alertas en Grafana](https://github.com/iesgrancapitan-CEIABD-BDA/proyecto-final-bda-2024-25-guadalupelunv/wiki/Alertas)
