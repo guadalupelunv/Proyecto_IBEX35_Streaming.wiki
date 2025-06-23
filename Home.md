@@ -11,3 +11,4 @@ En los siguiente apartados de esta Wiki se va a hablar detalladamente de la conf
 Además todos los archivos que usamos en el proyecto se encuentran en el repositorio en la carpeta de configuración.
 
 ![Portada](img/portada.jpg)
+
